@@ -122,3 +122,24 @@ A position can also appear in several snapshots, so we cannot count every appear
 Another limitation is that not all technology companies use Greenhouse. Our dataset only represents the companies and boards that we selected.
 
 Our goal is to use the snapshots to understand changes in advertised job openings over time, while keeping these limitations in mind.
+
+## Collection Schedule and Compression Update
+
+On November 30, 2026, we changed the compression
+method from gzip to xz to reduce storage usage.
+
+We tested both methods on the same snapshot.
+The file size decreased from approximately
+11 MB to 5.7 MB.
+
+We successfully tested the updated collect.sh
+script on all 55 job boards.
+
+Our planned collection frequency is once every
+24 hours at 09:00 UTC.
+
+Existing gzip snapshots remain unchanged.
+New snapshots will be saved as .jsonl.xz files.
+
+The normalization script will need to support
+both compression formats.
