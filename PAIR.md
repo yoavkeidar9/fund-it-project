@@ -53,11 +53,26 @@ We also updated SOURCE.md to describe the data we collected and the schema we pl
 
 The four snapshots gave us our first set of data that we can compare as the project continues.
 
+
+## Week 4 — Server Migration and Automated Data Collection
+
+This week, we met to discuss the next steps of our project. Following a conversation with Omer, we decided together to switch from gzip to xz compression due to the 500 MB storage limit.
+
+We understood that collecting a large number of observations throughout the semester would be important for identifying meaningful patterns and relationships in our data. Therefore, we wanted to reduce the size of each snapshot without losing any information.
+
+We worked together from Hili's computer to update the collection script, change the compression method, transfer the project to the course server and configure the automatic collection using cron.
+
+We used AI assistance mainly to understand how to implement the transition to xz and ensure that the compressed files were saved correctly without overwriting previous snapshots.
+
+The following day, Hili validated that the automatic collection ran successfully and that the data was collected and saved correctly.
+
+Yoav was responsible for reviewing the changes, updating the weekly work distribution, documenting the use of AI and completing the remaining project documentation.
+
 ## AI Assistance
 
 We used AI tools mainly to understand the technical requirements, plan the collection process and get help with Bash commands and troubleshooting.
 
-Below are two reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
+Below are three reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
 
 ### Prompt 1 — Project Planning
 
@@ -96,6 +111,19 @@ Below are two reconstructed prompts that summarize the main requests we made whi
 נשמח שתעזור לנו לבנות את הסקריפט באמצעות כלים סטנדרטיים של לינוקס, בעיקר Bash, curl ו־jq.
 
 חשוב לנו שהפתרון לא יהיה מסובך מדי, ושנסיים עם סקריפט שאנחנו באמת מבינים איך הוא עובד. לכן נרצה גם הסבר של השלבים המרכזיים, כיצד מריצים אותו, איך בודקים שהתוצאה תקינה ואיך מתמודדים עם שגיאות אפשריות."
+
+
+### Prompt 3 — Compression and Server Migration
+
+"אנחנו רוצים להעביר את הפרויקט שלנו לשרת הקורס ולהגדיר איסוף נתונים אוטומטי באמצעות cron.
+
+בעקבות מגבלת האחסון של 500MB, החלטנו לעבור משיטת הכיווץ gzip לשיטת הכיווץ xz.
+
+המטרה שלנו היא לאסוף כמה שיותר תצפיות לאורך הסמסטר כדי שנוכל לזהות מגמות וקשרים משמעותיים בנתונים, מבלי לחרוג ממגבלת האחסון.
+
+נשמח שתעזור לנו להבין כיצד לבצע את השינויים הנדרשים בסקריפט collect.sh, כיצד להשתמש ב־xz במקום gzip וכיצד לוודא שהקבצים נשמרים בצורה תקינה ושדגימות קודמות אינן נדרסות.
+
+חשוב לנו שתסביר את השינויים בקוד ואת הסיבה לכל שינוי, כדי שנוכל להבין את הסקריפט ולתחזק אותו בעצמנו בהמשך הפרויקט."
 
 ### How We Used AI
 
