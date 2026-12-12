@@ -45,7 +45,8 @@ while read -r ticker board; do
     URL="https://boards-api.greenhouse.io/v1/boards/${board}/jobs?content=true"
 
     HTTP=$(curl -sSL --connect-timeout 15 --max-time 180 \
-        --retry 2 \
+        --retry 2 --retry-delay 5 \
+        --user-agent "fund-it-project/1.0 (Hili Netz; netz.hili@post.runi.ac.il; +https://github.com/yoavkeidar9/fund-it-project)" \
         -o "$TMP/response.json" \
         -w '%{http_code}' "$URL") || {
         echo "ERROR: curl failed for $board"
@@ -108,7 +109,7 @@ mkdir -p "$PROJECT_DIR/raw/$DAY"
     exit 1
 }
 
-ln "$TMP/snapshot.jsonl.xz" "$DEST"
+mv "$TMP/snapshot.jsonl.xz" "$DEST"
 
 echo "SNAPSHOT FINISHED"
 echo "Boards collected: $COUNT"
