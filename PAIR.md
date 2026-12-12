@@ -68,11 +68,18 @@ The following day, Hili validated that the automatic collection ran successfully
 
 Yoav was responsible for reviewing the changes, updating the weekly work distribution, documenting the use of AI and completing the remaining project documentation.
 
+## December 9-12 — Improving the Data Collection Script
+This week, Hili was responsible for completing the project tasks, as Yoav was on military reserve duty.
+
+Hili updated the collection script according to the new project requirements to make the data collection process more reliable.
+
+After testing the updated script locally, Hili transferred it to the course server and verified that the automatic collection was still configured correctly.
+
 ## AI Assistance
 
 We used AI tools mainly to understand the technical requirements, plan the collection process and get help with Bash commands and troubleshooting.
 
-Below are three reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
+Below are four reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
 
 ### Prompt 1 — Project Planning
 
@@ -84,7 +91,7 @@ Below are three reconstructed prompts that summarize the main requests we made w
 
 אנחנו מעוניינים להשתמש בנתונים שמגיעים מ־Greenhouse, אבל חשוב לנו לאסוף מידע רק מחברות מסוימות שנבחר בעצמנו, כדי שנוכל לעקוב אחר אותה קבוצת חברות לאורך כל הפרויקט.
 
-נרצה שתעזור לנו להבין איך ניתן לבצע את הפרויקט מבחינה טכנית, איך לבחור חברות שמתאימות למחקר ואיך לארגן את הנתונים כך שנוכל להשוות בין דגימות שנאסוף בימים שונים.
+4נרצה שתעזור לנו להבין איך ניתן לבצע את הפרויקט מבחינה טכנית, איך לבחור חברות שמתאימות למחקר ואיך לארגן את הנתונים כך שנוכל להשוות בין דגימות שנאסוף בימים שונים.
 
 בנוסף, חשוב לנו לעמוד בכל הדרישות של הקורס, כולל שימוש בלינוקס, Bash, curl ו־Git, שמירה של נתונים גולמיים ללא שינוי, שימוש בשעון UTC ומגבלת אחסון של 500MB לכל הסמסטר.
 
@@ -125,6 +132,14 @@ Below are three reconstructed prompts that summarize the main requests we made w
 
 חשוב לנו שתסביר את השינויים בקוד ואת הסיבה לכל שינוי, כדי שנוכל להבין את הסקריפט ולתחזק אותו בעצמנו בהמשך הפרויקט."
 
+### Prompt 4 — Improving the Reliability of the Collection Script
+אנחנו נדרשים לשפר את סקריפט איסוף הנתונים הקיים שלנו.
+
+המרצה ביקש שנשתמש בדגלים --retry, --retry-delay, --max-time ו־--user-agent בפקודות curl.
+
+תסביר לי מה המשמעות של כל אחת מהפקודות והדגלים האלה, מתי משתמשים בהם, מה הסינטקס שלהם ומה המשמעות של כל חלק בסינטקס.
+
+חשוב לי שתתבסס אך ורק על החומר שנלמד במצגות ההרצאות והתרגולים של הקורס, ללא שימוש בשיטות או בפקודות נוספות שלא למדנו.
 ### How We Used AI
 
 The AI tools helped us understand different ways to approach the project and suggested solutions for the technical parts.
