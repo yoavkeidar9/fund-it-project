@@ -75,11 +75,18 @@ Hili updated the collection script according to the new project requirements to 
 
 After testing the updated script locally, Hili transferred it to the course server and verified that the automatic collection was still configured correctly.
 
+## December 14 — Data Normalization and Missing Snapshots
+
+For this part of the project, we worked together remotely on creating the normalization and gap detection scripts.
+
+We went through the assignment requirements together, ran both scripts on the course server and checked the results.
+
+We also verified that running the normalization script twice on the same data produced identical results.
 ## AI Assistance
 
 We used AI tools mainly to understand the technical requirements, plan the collection process and get help with Bash commands and troubleshooting.
 
-Below are four reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
+Below are five reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
 
 ### Prompt 1 — Project Planning
 
@@ -140,6 +147,16 @@ Below are four reconstructed prompts that summarize the main requests we made wh
 תסביר לי מה המשמעות של כל אחת מהפקודות והדגלים האלה, מתי משתמשים בהם, מה הסינטקס שלהם ומה המשמעות של כל חלק בסינטקס.
 
 חשוב לי שתתבסס אך ורק על החומר שנלמד במצגות ההרצאות והתרגולים של הקורס, ללא שימוש בשיטות או בפקודות נוספות שלא למדנו.
+
+## Prompt 5 — Data Normalization and Gap Detection
+"אנחנו עובדים על חלק 7 בפרויקט שלנו.
+
+תנחה אותנו שך שלבי תהליך העבודה על הסקריפטים normalise.sh ו-gaps.sh, ותסביר לנו את הפקודות ואת הנקודות החשובות לאורך הדרך, כדי שנוכל לבצע בעצמנו ולהבין את התהליך ולוודא שהכול עובד כמו שצריך.
+
+בנוסף, תסביר לנו כיצד לחלץ את השדות הרלוונטיים מקובצי ה-JSONL ולהמיר את הנתונים לטבלת CSV בהתאם לסכמה שהגדרנו.
+
+תתבסס על חומרי הקורס והנחיות המטלה בלבד, תוך שימוש ככל האפשר בפקודות ובתחביר שלמדנו בקורס, ללא תוספות שאינן נדרשות."
+
 ### How We Used AI
 
 The AI tools helped us understand different ways to approach the project and suggested solutions for the technical parts.

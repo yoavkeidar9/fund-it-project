@@ -38,7 +38,7 @@ We use UTC for the collection times and file names, as required by the course.
 
 We keep the previous snapshots because we want to compare the data over time. We do not edit the files after they are saved.
 
-## 3. Planned Dataset Schema
+## 3. Dataset Schema
 
 Later in the project, we will organize the collected information into one table.
 
@@ -135,8 +135,8 @@ The file size decreased from approximately
 We successfully tested the updated collect.sh
 script on all 55 job boards.
 
-Our planned collection frequency is once every
-24 hours at 09:00 UTC.
+Automatic daily collection started on December 1, 2026.
+Snapshots are collected once every 24 hours at 09:00 UTC.
 
 Existing gzip snapshots remain unchanged.
 New snapshots will be saved as .jsonl.xz files.
