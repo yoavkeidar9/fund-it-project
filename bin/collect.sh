@@ -22,7 +22,7 @@ awk 'NF != 2 { bad=1 } END { exit bad }' "$BOARDS" || {
 START_UTC=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 DAY="${START_UTC:0:10}"
 HHMM="${START_UTC:11:2}${START_UTC:14:2}"
-DEST="$PROJECT_DIR/raw/$DAY/$HHMM.jsonl.gz"
+DEST="$PROJECT_DIR/raw/$DAY/$HHMM.jsonl.xz"
 
 [ ! -e "$DEST" ] || {
     echo "ERROR: Snapshot already exists: $DEST"
@@ -45,7 +45,8 @@ while read -r ticker board; do
     URL="https://boards-api.greenhouse.io/v1/boards/${board}/jobs?content=true"
 
     HTTP=$(curl -sSL --connect-timeout 15 --max-time 180 \
-        --retry 2 \
+        --retry 2 --retry-delay 5 \
+        --user-agent "fund-it-project/1.0 (Hili Netz; netz.hili@post.runi.ac.il; +https://github.com/yoavkeidar9/fund-it-project)" \
         -o "$TMP/response.json" \
         -w '%{http_code}' "$URL") || {
         echo "ERROR: curl failed for $board"
@@ -92,8 +93,8 @@ done < "$BOARDS"
 }
 
 # Compress and validate
-gzip -c "$OUT" > "$TMP/snapshot.jsonl.gz"
-gzip -t "$TMP/snapshot.jsonl.gz"
+xz -c "$OUT" > "$TMP/snapshot.jsonl.xz"
+xz -t "$TMP/snapshot.jsonl.xz"
 
 [ "$(wc -l < "$OUT")" -eq 55 ] || {
     echo "ERROR: Snapshot does not contain 55 records"
@@ -108,7 +109,7 @@ mkdir -p "$PROJECT_DIR/raw/$DAY"
     exit 1
 }
 
-ln "$TMP/snapshot.jsonl.gz" "$DEST"
+mv "$TMP/snapshot.jsonl.xz" "$DEST"
 
 echo "SNAPSHOT FINISHED"
 echo "Boards collected: $COUNT"

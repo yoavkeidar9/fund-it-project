@@ -38,7 +38,7 @@ We use UTC for the collection times and file names, as required by the course.
 
 We keep the previous snapshots because we want to compare the data over time. We do not edit the files after they are saved.
 
-## 3. Planned Dataset Schema
+## 3. Dataset Schema
 
 Later in the project, we will organize the collected information into one table.
 
@@ -122,3 +122,24 @@ A position can also appear in several snapshots, so we cannot count every appear
 Another limitation is that not all technology companies use Greenhouse. Our dataset only represents the companies and boards that we selected.
 
 Our goal is to use the snapshots to understand changes in advertised job openings over time, while keeping these limitations in mind.
+
+## Collection Schedule and Compression Update
+
+On November 30, 2026, we changed the compression
+method from gzip to xz to reduce storage usage.
+
+We tested both methods on the same snapshot.
+The file size decreased from approximately
+11 MB to 5.7 MB.
+
+We successfully tested the updated collect.sh
+script on all 55 job boards.
+
+Automatic daily collection started on December 1, 2026.
+Snapshots are collected once every 24 hours at 09:00 UTC.
+
+Existing gzip snapshots remain unchanged.
+New snapshots will be saved as .jsonl.xz files.
+
+The normalization script will need to support
+both compression formats.

@@ -53,11 +53,40 @@ We also updated SOURCE.md to describe the data we collected and the schema we pl
 
 The four snapshots gave us our first set of data that we can compare as the project continues.
 
+
+## Week 4 — Server Migration and Automated Data Collection
+
+This week, we met to discuss the next steps of our project. Following a conversation with Omer, we decided together to switch from gzip to xz compression due to the 500 MB storage limit.
+
+We understood that collecting a large number of observations throughout the semester would be important for identifying meaningful patterns and relationships in our data. Therefore, we wanted to reduce the size of each snapshot without losing any information.
+
+We worked together from Hili's computer to update the collection script, change the compression method, transfer the project to the course server and configure the automatic collection using cron.
+
+We used AI assistance mainly to understand how to implement the transition to xz and ensure that the compressed files were saved correctly without overwriting previous snapshots.
+
+The following day, Hili validated that the automatic collection ran successfully and that the data was collected and saved correctly.
+
+Yoav was responsible for reviewing the changes, updating the weekly work distribution, documenting the use of AI and completing the remaining project documentation.
+
+## December 9-12 — Improving the Data Collection Script
+This week, Hili was responsible for completing the project tasks, as Yoav was on military reserve duty.
+
+Hili updated the collection script according to the new project requirements to make the data collection process more reliable.
+
+After testing the updated script locally, Hili transferred it to the course server and verified that the automatic collection was still configured correctly.
+
+## December 14 — Data Normalization and Missing Snapshots
+
+For this part of the project, we worked together remotely on creating the normalization and gap detection scripts.
+
+We went through the assignment requirements together, ran both scripts on the course server and checked the results.
+
+We also verified that running the normalization script twice on the same data produced identical results.
 ## AI Assistance
 
 We used AI tools mainly to understand the technical requirements, plan the collection process and get help with Bash commands and troubleshooting.
 
-Below are two reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
+Below are five reconstructed prompts that summarize the main requests we made while planning and preparing the project. They are not exact copies of the original conversations.
 
 ### Prompt 1 — Project Planning
 
@@ -69,7 +98,7 @@ Below are two reconstructed prompts that summarize the main requests we made whi
 
 אנחנו מעוניינים להשתמש בנתונים שמגיעים מ־Greenhouse, אבל חשוב לנו לאסוף מידע רק מחברות מסוימות שנבחר בעצמנו, כדי שנוכל לעקוב אחר אותה קבוצת חברות לאורך כל הפרויקט.
 
-נרצה שתעזור לנו להבין איך ניתן לבצע את הפרויקט מבחינה טכנית, איך לבחור חברות שמתאימות למחקר ואיך לארגן את הנתונים כך שנוכל להשוות בין דגימות שנאסוף בימים שונים.
+4נרצה שתעזור לנו להבין איך ניתן לבצע את הפרויקט מבחינה טכנית, איך לבחור חברות שמתאימות למחקר ואיך לארגן את הנתונים כך שנוכל להשוות בין דגימות שנאסוף בימים שונים.
 
 בנוסף, חשוב לנו לעמוד בכל הדרישות של הקורס, כולל שימוש בלינוקס, Bash, curl ו־Git, שמירה של נתונים גולמיים ללא שינוי, שימוש בשעון UTC ומגבלת אחסון של 500MB לכל הסמסטר.
 
@@ -96,6 +125,37 @@ Below are two reconstructed prompts that summarize the main requests we made whi
 נשמח שתעזור לנו לבנות את הסקריפט באמצעות כלים סטנדרטיים של לינוקס, בעיקר Bash, curl ו־jq.
 
 חשוב לנו שהפתרון לא יהיה מסובך מדי, ושנסיים עם סקריפט שאנחנו באמת מבינים איך הוא עובד. לכן נרצה גם הסבר של השלבים המרכזיים, כיצד מריצים אותו, איך בודקים שהתוצאה תקינה ואיך מתמודדים עם שגיאות אפשריות."
+
+
+### Prompt 3 — Compression and Server Migration
+
+"אנחנו רוצים להעביר את הפרויקט שלנו לשרת הקורס ולהגדיר איסוף נתונים אוטומטי באמצעות cron.
+
+בעקבות מגבלת האחסון של 500MB, החלטנו לעבור משיטת הכיווץ gzip לשיטת הכיווץ xz.
+
+המטרה שלנו היא לאסוף כמה שיותר תצפיות לאורך הסמסטר כדי שנוכל לזהות מגמות וקשרים משמעותיים בנתונים, מבלי לחרוג ממגבלת האחסון.
+
+נשמח שתעזור לנו להבין כיצד לבצע את השינויים הנדרשים בסקריפט collect.sh, כיצד להשתמש ב־xz במקום gzip וכיצד לוודא שהקבצים נשמרים בצורה תקינה ושדגימות קודמות אינן נדרסות.
+
+חשוב לנו שתסביר את השינויים בקוד ואת הסיבה לכל שינוי, כדי שנוכל להבין את הסקריפט ולתחזק אותו בעצמנו בהמשך הפרויקט."
+
+### Prompt 4 — Improving the Reliability of the Collection Script
+אנחנו נדרשים לשפר את סקריפט איסוף הנתונים הקיים שלנו.
+
+המרצה ביקש שנשתמש בדגלים --retry, --retry-delay, --max-time ו־--user-agent בפקודות curl.
+
+תסביר לי מה המשמעות של כל אחת מהפקודות והדגלים האלה, מתי משתמשים בהם, מה הסינטקס שלהם ומה המשמעות של כל חלק בסינטקס.
+
+חשוב לי שתתבסס אך ורק על החומר שנלמד במצגות ההרצאות והתרגולים של הקורס, ללא שימוש בשיטות או בפקודות נוספות שלא למדנו.
+
+## Prompt 5 — Data Normalization and Gap Detection
+"אנחנו עובדים על חלק 7 בפרויקט שלנו.
+
+תנחה אותנו שך שלבי תהליך העבודה על הסקריפטים normalise.sh ו-gaps.sh, ותסביר לנו את הפקודות ואת הנקודות החשובות לאורך הדרך, כדי שנוכל לבצע בעצמנו ולהבין את התהליך ולוודא שהכול עובד כמו שצריך.
+
+בנוסף, תסביר לנו כיצד לחלץ את השדות הרלוונטיים מקובצי ה-JSONL ולהמיר את הנתונים לטבלת CSV בהתאם לסכמה שהגדרנו.
+
+תתבסס על חומרי הקורס והנחיות המטלה בלבד, תוך שימוש ככל האפשר בפקודות ובתחביר שלמדנו בקורס, ללא תוספות שאינן נדרשות."
 
 ### How We Used AI
 
