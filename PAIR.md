@@ -82,6 +82,19 @@ For this part of the project, we worked together remotely on creating the normal
 We went through the assignment requirements together, ran both scripts on the course server and checked the results.
 
 We also verified that running the normalization script twice on the same data produced identical results.
+
+## December 23 — Server Troubleshooting and Data Analysis
+
+We investigated why the automatic data collection had stopped and discovered that Hili's home directory on the course server was mounted in read-only mode. We confirmed that the last available snapshot on the server was collected on December 19.
+
+We then worked together on creating analyse.sh to analyse the normalized dataset and generate data/findings.json.
+
+We successfully tested the script on 19 snapshot days, containing 11,895 unique board postings.
+
+We used ChatGPT to help troubleshoot the server issue, develop the analysis script and understand the results. We executed the commands, tested the script and verified the results.
+
+
+
 ## AI Assistance
 
 We used AI tools mainly to understand the technical requirements, plan the collection process and get help with Bash commands and troubleshooting.

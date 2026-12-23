@@ -1,0 +1,721 @@
+{
+  "summary": {
+    "first_date": "2026-11-17",
+    "last_date": "2026-12-14",
+    "snapshot_days": 19,
+    "total_unique_board_postings": 11895
+  },
+  "daily_trends": [
+    {
+      "date": "2026-11-17",
+      "previous_date": null,
+      "open_jobs": 8366,
+      "observed_boards": 55,
+      "comparable_boards": 0,
+      "new_jobs": null,
+      "removed_jobs": null,
+      "early_career_jobs": 172,
+      "early_career_pct": 2.06
+    },
+    {
+      "date": "2026-11-18",
+      "previous_date": "2026-11-17",
+      "open_jobs": 8372,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 210,
+      "removed_jobs": 204,
+      "early_career_jobs": 172,
+      "early_career_pct": 2.05
+    },
+    {
+      "date": "2026-11-19",
+      "previous_date": "2026-11-18",
+      "open_jobs": 8404,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 226,
+      "removed_jobs": 202,
+      "early_career_jobs": 175,
+      "early_career_pct": 2.08
+    },
+    {
+      "date": "2026-11-20",
+      "previous_date": "2026-11-19",
+      "open_jobs": 8409,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 200,
+      "removed_jobs": 202,
+      "early_career_jobs": 177,
+      "early_career_pct": 2.1
+    },
+    {
+      "date": "2026-11-30",
+      "previous_date": "2026-11-20",
+      "open_jobs": 8471,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 899,
+      "removed_jobs": 867,
+      "early_career_jobs": 173,
+      "early_career_pct": 2.04
+    },
+    {
+      "date": "2026-12-01",
+      "previous_date": "2026-11-30",
+      "open_jobs": 8456,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 196,
+      "removed_jobs": 221,
+      "early_career_jobs": 187,
+      "early_career_pct": 2.21
+    },
+    {
+      "date": "2026-12-02",
+      "previous_date": "2026-12-01",
+      "open_jobs": 8457,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 170,
+      "removed_jobs": 189,
+      "early_career_jobs": 188,
+      "early_career_pct": 2.22
+    },
+    {
+      "date": "2026-12-03",
+      "previous_date": "2026-12-02",
+      "open_jobs": 8492,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 215,
+      "removed_jobs": 199,
+      "early_career_jobs": 185,
+      "early_career_pct": 2.18
+    },
+    {
+      "date": "2026-12-04",
+      "previous_date": "2026-12-03",
+      "open_jobs": 8536,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 212,
+      "removed_jobs": 199,
+      "early_career_jobs": 180,
+      "early_career_pct": 2.11
+    },
+    {
+      "date": "2026-12-05",
+      "previous_date": "2026-12-04",
+      "open_jobs": 8566,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 186,
+      "removed_jobs": 182,
+      "early_career_jobs": 175,
+      "early_career_pct": 2.04
+    },
+    {
+      "date": "2026-12-06",
+      "previous_date": "2026-12-05",
+      "open_jobs": 8556,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 4,
+      "removed_jobs": 20,
+      "early_career_jobs": 175,
+      "early_career_pct": 2.05
+    },
+    {
+      "date": "2026-12-07",
+      "previous_date": "2026-12-06",
+      "open_jobs": 8556,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 23,
+      "removed_jobs": 34,
+      "early_career_jobs": 175,
+      "early_career_pct": 2.05
+    },
+    {
+      "date": "2026-12-08",
+      "previous_date": "2026-12-07",
+      "open_jobs": 8523,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 174,
+      "removed_jobs": 230,
+      "early_career_jobs": 179,
+      "early_career_pct": 2.1
+    },
+    {
+      "date": "2026-12-09",
+      "previous_date": "2026-12-08",
+      "open_jobs": 8515,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 195,
+      "removed_jobs": 219,
+      "early_career_jobs": 174,
+      "early_career_pct": 2.04
+    },
+    {
+      "date": "2026-12-10",
+      "previous_date": "2026-12-09",
+      "open_jobs": 8547,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 213,
+      "removed_jobs": 210,
+      "early_career_jobs": 172,
+      "early_career_pct": 2.01
+    },
+    {
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "open_jobs": 8536,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 164,
+      "removed_jobs": 198,
+      "early_career_jobs": 175,
+      "early_career_pct": 2.05
+    },
+    {
+      "date": "2026-12-12",
+      "previous_date": "2026-12-11",
+      "open_jobs": 8592,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 207,
+      "removed_jobs": 177,
+      "early_career_jobs": 176,
+      "early_career_pct": 2.05
+    },
+    {
+      "date": "2026-12-13",
+      "previous_date": "2026-12-12",
+      "open_jobs": 8590,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 8,
+      "removed_jobs": 16,
+      "early_career_jobs": 176,
+      "early_career_pct": 2.05
+    },
+    {
+      "date": "2026-12-14",
+      "previous_date": "2026-12-13",
+      "open_jobs": 8568,
+      "observed_boards": 55,
+      "comparable_boards": 55,
+      "new_jobs": 27,
+      "removed_jobs": 57,
+      "early_career_jobs": 176,
+      "early_career_pct": 2.05
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "NET",
+      "open_jobs": 552,
+      "new_jobs": 218,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 0.46
+    },
+    {
+      "ticker": "MDB",
+      "open_jobs": 451,
+      "new_jobs": 188,
+      "new_early_career_jobs": 6,
+      "new_early_career_pct": 3.19
+    },
+    {
+      "ticker": "DASH",
+      "open_jobs": 421,
+      "new_jobs": 100,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "DDOG",
+      "open_jobs": 405,
+      "new_jobs": 125,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 0.8
+    },
+    {
+      "ticker": "BRZE",
+      "open_jobs": 397,
+      "new_jobs": 176,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "ZS",
+      "open_jobs": 348,
+      "new_jobs": 153,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "ESTC",
+      "open_jobs": 341,
+      "new_jobs": 188,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "OKTA",
+      "open_jobs": 333,
+      "new_jobs": 160,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "CRWV",
+      "open_jobs": 329,
+      "new_jobs": 119,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "IOT",
+      "open_jobs": 317,
+      "new_jobs": 99,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "TOST",
+      "open_jobs": 266,
+      "new_jobs": 177,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "RBLX",
+      "open_jobs": 257,
+      "new_jobs": 58,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 1.72
+    },
+    {
+      "ticker": "COIN",
+      "open_jobs": 245,
+      "new_jobs": 79,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 1.27
+    },
+    {
+      "ticker": "GTLB",
+      "open_jobs": 229,
+      "new_jobs": 96,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 1.04
+    },
+    {
+      "ticker": "RBRK",
+      "open_jobs": 226,
+      "new_jobs": 102,
+      "new_early_career_jobs": 3,
+      "new_early_career_pct": 2.94
+    },
+    {
+      "ticker": "AFRM",
+      "open_jobs": 222,
+      "new_jobs": 79,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 1.27
+    },
+    {
+      "ticker": "RDDT",
+      "open_jobs": 183,
+      "new_jobs": 83,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "HOOD",
+      "open_jobs": 181,
+      "new_jobs": 72,
+      "new_early_career_jobs": 20,
+      "new_early_career_pct": 27.78
+    },
+    {
+      "ticker": "ABNB",
+      "open_jobs": 177,
+      "new_jobs": 83,
+      "new_early_career_jobs": 6,
+      "new_early_career_pct": 7.23
+    },
+    {
+      "ticker": "APPN",
+      "open_jobs": 150,
+      "new_jobs": 47,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "LYFT",
+      "open_jobs": 148,
+      "new_jobs": 58,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "FIG",
+      "open_jobs": 147,
+      "new_jobs": 44,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "TTD",
+      "open_jobs": 146,
+      "new_jobs": 74,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "BOX",
+      "open_jobs": 143,
+      "new_jobs": 95,
+      "new_early_career_jobs": 5,
+      "new_early_career_pct": 5.26
+    },
+    {
+      "ticker": "PINS",
+      "open_jobs": 130,
+      "new_jobs": 52,
+      "new_early_career_jobs": 2,
+      "new_early_career_pct": 3.85
+    },
+    {
+      "ticker": "KVYO",
+      "open_jobs": 126,
+      "new_jobs": 34,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "ASAN",
+      "open_jobs": 118,
+      "new_jobs": 45,
+      "new_early_career_jobs": 3,
+      "new_early_career_pct": 6.67
+    },
+    {
+      "ticker": "TWLO",
+      "open_jobs": 111,
+      "new_jobs": 88,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "CART",
+      "open_jobs": 109,
+      "new_jobs": 54,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "ZETA",
+      "open_jobs": 98,
+      "new_jobs": 25,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "PAYO",
+      "open_jobs": 93,
+      "new_jobs": 36,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 2.78
+    },
+    {
+      "ticker": "FIVN",
+      "open_jobs": 93,
+      "new_jobs": 25,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "FROG",
+      "open_jobs": 90,
+      "new_jobs": 41,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "DBX",
+      "open_jobs": 89,
+      "new_jobs": 76,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 1.32
+    },
+    {
+      "ticker": "AI",
+      "open_jobs": 89,
+      "new_jobs": 18,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "ROKU",
+      "open_jobs": 88,
+      "new_jobs": 19,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "CHYM",
+      "open_jobs": 75,
+      "new_jobs": 28,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "UPST",
+      "open_jobs": 72,
+      "new_jobs": 21,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "DUOL",
+      "open_jobs": 61,
+      "new_jobs": 17,
+      "new_early_career_jobs": 3,
+      "new_early_career_pct": 17.65
+    },
+    {
+      "ticker": "SOFI",
+      "open_jobs": 60,
+      "new_jobs": 38,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "STUB",
+      "open_jobs": 57,
+      "new_jobs": 26,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "FSLY",
+      "open_jobs": 52,
+      "new_jobs": 26,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "PD",
+      "open_jobs": 52,
+      "new_jobs": 17,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "COUR",
+      "open_jobs": 45,
+      "new_jobs": 42,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "BILL",
+      "open_jobs": 42,
+      "new_jobs": 27,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "APP",
+      "open_jobs": 34,
+      "new_jobs": 9,
+      "new_early_career_jobs": 1,
+      "new_early_career_pct": 11.11
+    },
+    {
+      "ticker": "LIF",
+      "open_jobs": 34,
+      "new_jobs": 18,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "YEXT",
+      "open_jobs": 34,
+      "new_jobs": 23,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "FIGR",
+      "open_jobs": 29,
+      "new_jobs": 20,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "SPT",
+      "open_jobs": 26,
+      "new_jobs": 14,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "NXDR",
+      "open_jobs": 26,
+      "new_jobs": 9,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "DOCS",
+      "open_jobs": 13,
+      "new_jobs": 4,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "GEMI",
+      "open_jobs": 5,
+      "new_jobs": 2,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    },
+    {
+      "ticker": "UPWK",
+      "open_jobs": 3,
+      "new_jobs": 2,
+      "new_early_career_jobs": 0,
+      "new_early_career_pct": 0.0
+    }
+  ],
+  "top_locations": [
+    {
+      "location": "Hybrid",
+      "jobs": 405
+    },
+    {
+      "location": "San Mateo, CA, United States",
+      "jobs": 229
+    },
+    {
+      "location": "Remote - USA",
+      "jobs": 207
+    },
+    {
+      "location": "United States",
+      "jobs": 189
+    },
+    {
+      "location": "San Francisco, CA",
+      "jobs": 152
+    },
+    {
+      "location": "Remote - United States",
+      "jobs": 121
+    },
+    {
+      "location": "Remote - US",
+      "jobs": 112
+    },
+    {
+      "location": "New York City",
+      "jobs": 111
+    },
+    {
+      "location": "San Francisco",
+      "jobs": 103
+    },
+    {
+      "location": "Remote US",
+      "jobs": 101
+    },
+    {
+      "location": "New York, NY",
+      "jobs": 95
+    },
+    {
+      "location": "Chicago",
+      "jobs": 88
+    },
+    {
+      "location": "United States - Remote",
+      "jobs": 87
+    },
+    {
+      "location": "Tokyo, Japan",
+      "jobs": 86
+    },
+    {
+      "location": "Dublin, Ireland",
+      "jobs": 83
+    },
+    {
+      "location": "McLean, Virginia",
+      "jobs": 78
+    },
+    {
+      "location": "Distributed",
+      "jobs": 76
+    },
+    {
+      "location": "San Francisco, CA • New York, NY • United States",
+      "jobs": 76
+    },
+    {
+      "location": "Remote Canada",
+      "jobs": 76
+    },
+    {
+      "location": "Remote, United States",
+      "jobs": 75
+    }
+  ],
+  "job_categories": [
+    {
+      "category": "Engineering",
+      "jobs": 3049
+    },
+    {
+      "category": "Other",
+      "jobs": 2617
+    },
+    {
+      "category": "Sales",
+      "jobs": 1484
+    },
+    {
+      "category": "Data & AI",
+      "jobs": 455
+    },
+    {
+      "category": "Operations",
+      "jobs": 286
+    },
+    {
+      "category": "Marketing",
+      "jobs": 283
+    },
+    {
+      "category": "Product",
+      "jobs": 274
+    },
+    {
+      "category": "Finance",
+      "jobs": 120
+    }
+  ],
+  "limitations": [
+    "Early-career and job categories are inferred from titles.",
+    "Changes are compared only across boards observed in both snapshots.",
+    "New jobs are newly observed advertisements, not actual hires.",
+    "Revenue growth data is not included in the current dataset."
+  ]
+}
