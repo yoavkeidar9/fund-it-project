@@ -26,3 +26,23 @@ A manual collection on December 29 at 11:44 UTC produced a valid snapshot with 5
 
 Historical raw files were not modified. The Coursera API issue remains unresolved.
 No snapshots were found for December 20-28, 2026. The scheduled 09:00 UTC snapshot on December 29 was also missing. Collection resumed manually at 11:44 UTC on December 29. The exact cause of each missed collection has not been established.
+
+## Data Analysis
+
+The analyse.sh script reads data/dataset.csv and generates
+data/findings.json for the future project dashboard.
+
+We use Python within Bash because the CSV contains quoted
+fields with commas, and comparing job postings across
+snapshots requires reliable CSV parsing and set operations.
+
+The analysis includes daily hiring trends, company
+comparisons, newly observed postings, job categories,
+locations and early-career positions.
+
+Early-career positions and job categories are classified
+using keywords in job titles.
+
+Changes are calculated only for boards observed in both
+snapshots. Job postings do not represent actual hires.
+Revenue growth analysis requires additional financial data.
