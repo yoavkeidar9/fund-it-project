@@ -37,6 +37,7 @@ OUT="$TMP/snapshot.jsonl"
 : > "$OUT"
 
 COUNT=0
+FAILED=0
 
 while read -r ticker board; do
     echo "Collecting $ticker ($board)..."
@@ -44,26 +45,43 @@ while read -r ticker board; do
     REQUESTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)
     URL="https://boards-api.greenhouse.io/v1/boards/${board}/jobs?content=true"
 
-    HTTP=$(curl -sSL --connect-timeout 15 --max-time 180 \
+    ERROR=""
+    if ! HTTP=$(curl -sSL --connect-timeout 15 --max-time 180 \
         --retry 2 --retry-delay 5 \
         --user-agent "fund-it-project/1.0 (Hili Netz; netz.hili@post.runi.ac.il; +https://github.com/yoavkeidar9/fund-it-project)" \
         -o "$TMP/response.json" \
-        -w '%{http_code}' "$URL") || {
-        echo "ERROR: curl failed for $board"
-        exit 1
-    }
-
-    [ "$HTTP" = "200" ] || {
-        echo "ERROR: HTTP $HTTP for $board"
-        exit 1
-    }
-
-    jq -e '.jobs | type == "array"' "$TMP/response.json" >/dev/null || {
-        echo "ERROR: Invalid JSON for $board"
-        exit 1
-    }
+        -w '%{http_code}' "$URL"); then
+        ERROR="curl failed"
+    elif [ "$HTTP" != "200" ]; then
+        ERROR="HTTP $HTTP"
+    elif ! jq -e '.jobs | type == "array"' "$TMP/response.json" >/dev/null; then
+        ERROR="Invalid JSON"
+    fi
 
     COMPLETED=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+    if [ -n "$ERROR" ]; then
+        jq -cn --arg ticker "$ticker" --arg board "$board" \
+            --arg requested "$REQUESTED" --arg completed "$COMPLETED" \
+            --arg http "$HTTP" --arg error "$ERROR" \
+            '{
+                ticker: $ticker,
+                board_token: $board,
+                requested_at_utc: $requested,
+                completed_at_utc: $completed,
+                http_status: (if $http == "" or $http == "000" then null else ($http | tonumber) end),
+                ok: false,
+                content_requested: true,
+                jobs_count: null,
+                response: null,
+                error: $error
+            }' >> "$OUT"
+        FAILED=$((FAILED + 1))
+        COUNT=$((COUNT + 1))
+        echo "WARNING: $board - $ERROR ($COUNT/55)" >&2
+        sleep 1
+        continue
+    fi
 
     jq -c \
         --arg ticker "$ticker" \
@@ -92,6 +110,11 @@ done < "$BOARDS"
     exit 1
 }
 
+[ "$FAILED" -lt "$COUNT" ] || {
+    echo "ERROR: All boards failed; no snapshot saved" >&2
+    exit 1
+}
+
 # Compress and validate
 xz -c "$OUT" > "$TMP/snapshot.jsonl.xz"
 xz -t "$TMP/snapshot.jsonl.xz"
@@ -112,5 +135,6 @@ mkdir -p "$PROJECT_DIR/raw/$DAY"
 mv "$TMP/snapshot.jsonl.xz" "$DEST"
 
 echo "SNAPSHOT FINISHED"
-echo "Boards collected: $COUNT"
+echo "Boards collected: $((COUNT - FAILED))/$COUNT"
+echo "Boards failed: $FAILED"
 echo "Saved to: $DEST"

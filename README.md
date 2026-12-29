@@ -13,3 +13,16 @@ The server uses Israel time, so we set cron to run every day at 11:00, which is 
 We tested the updated script locally and checked the cron settings on the server.
 The first automatic collection ran successfully on December 1, 2026, at 09:00 UTC. All 55 job boards were collected.
 
+
+### December 2026 - Coursera API failure
+
+After the server write access was restored, Hili identified an HTTP 404 error from the Coursera Greenhouse API. The collection script stopped after 52 successful boards without saving a snapshot.
+
+On December 29, Yoav reproduced the error and updated collect.sh with assistance from ChatGPT to handle individual board failures without stopping the entire collection.
+
+Failed requests are recorded with ok=false and jobs_count=null, preventing missing data from being interpreted as zero job openings. If all boards fail, no snapshot is saved.
+
+A manual collection on December 29 at 11:44 UTC produced a valid snapshot with 55 board records, 54 successful requests, one failed request and 8,331 job records.
+
+Historical raw files were not modified. The Coursera API issue remains unresolved.
+No snapshots were found for December 20-28, 2026. The scheduled 09:00 UTC snapshot on December 29 was also missing. Collection resumed manually at 11:44 UTC on December 29. The exact cause of each missed collection has not been established.
