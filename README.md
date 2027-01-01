@@ -46,3 +46,26 @@ using keywords in job titles.
 Changes are calculated only for boards observed in both
 snapshots. Job postings do not represent actual hires.
 Revenue growth analysis requires additional financial data.
+
+
+## Docker Setup
+
+The project can run inside a Docker container based on Ubuntu Noble.
+
+Build the image:
+
+```bash
+docker build -t fund-it-project .
+```
+
+Run the complete pipeline:
+
+```bash
+docker run --rm fund-it-project
+```
+
+The container runs collect.sh, normalise.sh and analyse.sh sequentially. A successful test on January 1, 2027 collected 54 of 55 job boards and generated findings.json.
+
+The existing Coursera HTTP 404 error was handled without interrupting the pipeline.
+
+Files generated during this test remain inside the temporary container and are removed when it exits.

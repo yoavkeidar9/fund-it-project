@@ -93,6 +93,14 @@ We successfully tested the script on 19 snapshot days, containing 11,895 unique 
 
 We used ChatGPT to help troubleshoot the server issue, develop the analysis script and understand the results. We executed the commands, tested the script and verified the results.
 
+## January 1, 2027 — Docker Setup (Homework 9)
+
+- We created a Dockerfile based on Ubuntu Noble and configured the dependencies required by the project.
+- We successfully built and tested the complete collection, normalization and analysis pipeline.
+- The test collected 54 of 55 job boards and generated findings.json successfully.
+- We handled the existing Coursera HTTP 404 error without interrupting the pipeline.
+- Yoav performed the terminal commands, Git operations and server synchronization.
+- We used ChatGPT to assist with the Docker configuration, command explanations and troubleshooting.
 
 
 ## AI Assistance
